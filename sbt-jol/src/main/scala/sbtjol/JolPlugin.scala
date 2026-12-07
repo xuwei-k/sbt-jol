@@ -118,7 +118,7 @@ object JolPlugin extends sbt.AutoPlugin {
           artifactId
         ),
       ),
-      revision
+      coursier.version.VersionConstraint(revision)
     )
     coursier.Fetch().addDependencies(dependency).runResult().files
   }
