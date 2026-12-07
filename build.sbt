@@ -1,7 +1,7 @@
 import ReleaseTransformations.*
 
 val sbt2 = "2.0.12"
-def sbt1 = "1.13.1"
+def sbt1 = "1.13.2"
 val Scala3 = scala_version_from_sbt_version.ScalaVersionFromSbtVersion(sbt2)
 val Scala212 = scala_version_from_sbt_version.ScalaVersionFromSbtVersion(sbt1)
 
